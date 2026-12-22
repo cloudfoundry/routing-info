@@ -3,15 +3,15 @@ module code.cloudfoundry.org/routing-info
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/bbs/models v1.37.0
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	code.cloudfoundry.org/bbs/models v1.39.0
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 )
 
 require (
-	code.cloudfoundry.org/bbs/encryption v1.35.0 // indirect
-	code.cloudfoundry.org/bbs/format v1.24.0 // indirect
-	code.cloudfoundry.org/lager/v3 v3.98.0 // indirect
+	code.cloudfoundry.org/bbs/encryption v1.37.0 // indirect
+	code.cloudfoundry.org/bbs/format v1.25.0 // indirect
+	code.cloudfoundry.org/lager/v3 v3.99.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
